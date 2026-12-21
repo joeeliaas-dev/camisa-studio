@@ -33,7 +33,15 @@
   };
 
   const VIEWBOX = { width: 400, height: 440 };
-  const LOGO_LIMITS = { minSize: 30, maxSize: 180, minX: 60, maxX: 340, minY: 70, maxY: 390 };
+  const LOGO_LIMITS = {
+    minSize: 30,
+    maxFrontSize: 260,
+    maxBackSize: 380,
+    minX: 60,
+    maxX: 340,
+    minY: 70,
+    maxY: 390,
+  };
   const MAX_BYTES = 5 * 1024 * 1024;
   const HEX_COLOR = /^#[0-9a-f]{6}$/;
 
@@ -129,6 +137,7 @@
   const viewPlace = (view) => (view === 'back' ? 'la espalda' : 'el frente');
   const viewLabel = (view) => (view === 'back' ? 'Espalda' : 'Frente');
   const otherView = (view) => (view === 'back' ? 'front' : 'back');
+  const maxLogoSize = (view) => (view === 'back' ? LOGO_LIMITS.maxBackSize : LOGO_LIMITS.maxFrontSize);
 
   const showError = (message = '') => {
     el.logoError.textContent = message;
@@ -467,6 +476,7 @@
   }
 
   function syncSizeControl(viewState) {
+    el.sizeRange.max = String(maxLogoSize(state.view));
     el.sizeRange.value = String(viewState.size);
     el.sizeOut.textContent = String(viewState.size);
   }
@@ -477,7 +487,7 @@
     const next = Number(value);
     if (!Number.isFinite(next)) return;
 
-    viewState.size = clamp(Math.round(next), LOGO_LIMITS.minSize, LOGO_LIMITS.maxSize);
+    viewState.size = clamp(Math.round(next), LOGO_LIMITS.minSize, maxLogoSize(state.view));
     syncSizeControl(viewState);
     clampLogoPosition(viewState);
     scheduleRender();
