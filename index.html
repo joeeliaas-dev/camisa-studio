@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camisa Studio — Diseña tu prenda</title>
+  <meta name="description" content="Personalizador de prendas: elige el corte, el color y coloca tus logos en el frente o la espalda. Vista previa en vivo y descarga en PNG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- Barra de navegación -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Camisa Studio, inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <circle cx="24" cy="24" r="21.5" fill="#ffffff" stroke="#097fe8" stroke-width="2.5"/>
+            <path d="M13 18c3-7 8-9 11-9s8 2 11 9" fill="none" stroke="#02093a" stroke-width="2.3" stroke-linecap="round"/>
+            <circle cx="17.5" cy="23" r="1.9" fill="#000"/>
+            <circle cx="30.5" cy="23" r="1.9" fill="#000"/>
+            <path d="M17 29.5c2.2 3 4.6 4.3 7 4.3s4.8-1.3 7-4.3" fill="none" stroke="#000" stroke-width="2.1" stroke-linecap="round"/>
+            <circle cx="11.5" cy="28" r="2.2" fill="#f6d5b8"/>
+            <circle cx="36.5" cy="28" r="2.2" fill="#f6d5b8"/>
+          </svg>
+        </span>
+        <span class="brand-name">Camisa<span>Studio</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#estudio">Estudio</a>
+        <a href="#prenda">Prenda</a>
+        <a href="#logo">Logo</a>
+        <a href="#descarga">Descarga</a>
+      </nav>
+
+      <a class="btn-ghost-cta" href="#estudio">Abrir estudio</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-marks" aria-hidden="true">
+        <span class="mark mark-a">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#097fe8" stroke-width="2.5"/><path d="M12 19c3-8 9-10 12-10s9 2 12 10" fill="none" stroke="#097fe8" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="23" r="2" fill="#000"/><circle cx="30.5" cy="23" r="2" fill="#000"/><path d="M17 30c2.3 2.8 4.7 4 7 4s4.7-1.2 7-4" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/><circle cx="11.5" cy="28" r="2.3" fill="#f6d5b8"/><circle cx="36.5" cy="28" r="2.3" fill="#f6d5b8"/></svg>
+        </span>
+        <span class="mark mark-b">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#f64932" stroke-width="2.5"/><path d="M11 21c2-8 9-11 13-11 6 0 11 4 13 11-4-2-8-3-13-3s-9 1-13 3z" fill="#02093a"/><circle cx="17.5" cy="24" r="2" fill="#000"/><circle cx="30.5" cy="24" r="2" fill="#000"/><path d="M19 32c1.6 1.5 3.4 2 5 2s3.4-.5 5-2" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="mark mark-c">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#ffb110" stroke-width="2.5"/><circle cx="17.5" cy="23" r="7" fill="none" stroke="#02093a" stroke-width="2.1"/><circle cx="30.5" cy="23" r="7" fill="none" stroke="#02093a" stroke-width="2.1"/><path d="M24.5 23h-1" stroke="#02093a" stroke-width="2.1"/><circle cx="17.5" cy="23" r="2" fill="#000"/><circle cx="30.5" cy="23" r="2" fill="#000"/><path d="M18 33c2 2 4 3 6 3s4-1 6-3" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="mark mark-d">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#62aef0" stroke-width="2.5"/><path d="M13 20c1-7 7-11 11-11s10 4 11 11" fill="none" stroke="#ffb110" stroke-width="3" stroke-linecap="round"/><circle cx="17.5" cy="24" r="2" fill="#000"/><path d="M27 24c1-1.3 2.4-1.3 3.4 0" fill="none" stroke="#000" stroke-width="2.1" stroke-linecap="round"/><path d="M18 30c2 2.6 4 3.6 6 3.6s4-1 6-3.6" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/><circle cx="11.5" cy="28" r="2.2" fill="#f6d5b8"/></svg>
+        </span>
+        <span class="mark mark-e">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#097fe8" stroke-width="2.5"/><path d="M11 23c0-9 6-14 13-14s13 5 13 14" fill="none" stroke="#f64932" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="24" r="2" fill="#000"/><circle cx="30.5" cy="24" r="2" fill="#000"/><path d="M20 32c2.5 1.2 5.5 1.2 8 0" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/><path d="M15 38c2-1 4-1.5 9-1.5s7 .5 9 1.5" fill="none" stroke="#62aef0" stroke-width="2.1" stroke-linecap="round"/></svg>
+        </span>
+        <span class="mark mark-f">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#f64932" stroke-width="2.5"/><path d="M12 18c4-6 8-8 12-8s8 2 12 8" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="23" r="2" fill="#000"/><circle cx="30.5" cy="23" r="2" fill="#000"/><circle cx="24" cy="31" r="3.6" fill="#02093a"/><circle cx="36.5" cy="28" r="2.3" fill="#ffb110"/></svg>
+        </span>
+        <span class="mark mark-g">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#ffb110" stroke-width="2.5"/><path d="M10 20c5-8 9-10 14-10s9 2 14 10" fill="none" stroke="#097fe8" stroke-width="2.4" stroke-linecap="round"/><circle cx="17.5" cy="23" r="2" fill="#000"/><circle cx="30.5" cy="23" r="2" fill="#000"/><path d="M17 30c2.3 2.8 4.7 4 7 4s4.7-1.2 7-4" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/><circle cx="11.5" cy="28" r="2.3" fill="#f6d5b8"/><circle cx="36.5" cy="28" r="2.3" fill="#f6d5b8"/></svg>
+        </span>
+      </div>
+
+      <p class="hero-kicker"><span class="pill pill-peach">Personalizador de prendas</span></p>
+      <h1 id="heroTitle">Diseña tu <span class="hl-pill">camisa</span><br>a tu manera.</h1>
+      <p class="hero-lead">Elige el corte, píntala con tu color y coloca tus logos en el frente y la espalda. Vista previa en vivo, sin registro y lista para descargar.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#estudio">Empezar a diseñar</a>
+        <a class="btn-ghost" href="#steps">Ver cómo funciona</a>
+      </div>
+
+      <svg class="doodle doodle-left" viewBox="0 0 90 60" aria-hidden="true">
+        <path d="M4 42c10-22 22-24 28-12s16 8 22-6 16-16 28-6" fill="none" stroke="#f64932" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <svg class="doodle doodle-right" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 6l5.5 17.5L55 29l-17.5 5.5L32 52l-5.5-17.5L9 29l17.5-5.5z" fill="#ffb110" stroke="#02093a" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>
+    </section>
+    <!-- Estudio -->
+    <section class="studio" id="estudio" aria-label="Estudio de diseño">
+      <!-- Vista previa -->
+      <div class="preview-card" id="prenda">
+        <div class="preview-bar">
+          <div class="preview-heading">
+            <span class="live-pill"><span class="live-dot"></span>Vista en vivo</span>
+            <h2>Tu prenda</h2>
+          </div>
+          <div class="segmented" id="viewToggle" role="group" aria-label="Vista de la prenda">
+            <button type="button" class="active" data-view="front">Frente</button>
+            <button type="button" data-view="back">Espalda</button>
+          </div>
+        </div>
+
+        <div class="stage">
+          <svg id="shirt" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vista previa de la prenda"></svg>
+        </div>
+
+        <div class="stage-foot">
+          <svg class="info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+          <p class="hint" id="stageHint" aria-live="polite">Adjunta tu logo para verlo en el frente o la espalda.</p>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <div class="controls">
+        <section class="card" aria-labelledby="cardPrenda">
+          <div class="card-head">
+            <span class="step-num">1</span>
+            <div>
+              <h2 class="card-title" id="cardPrenda">Elige tu prenda</h2>
+              <p class="card-sub">Corte, caída y color de fondo.</p>
+            </div>
+          </div>
+
+          <div class="type-grid" id="typeGrid" role="group" aria-label="Tipo de prenda">
+            <button type="button" class="type-btn" data-type="medico">
+              <span class="type-art art-sky" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M22 10l-9 5-6 10 7 4 5-6v24c0 2 1 3 3 3h20c2 0 3-1 3-3V23l5 6 7-4-6-10-9-5-5 8-5-8-5 8z" fill="#fff" stroke="#02093a" stroke-width="1.8" stroke-linejoin="round"/><path d="M26 24l6 7 6-7" fill="none" stroke="#02093a" stroke-width="1.8" stroke-linecap="round"/><rect x="27" y="38" width="10" height="9" rx="1" fill="none" stroke="#02093a" stroke-width="1.6"/></svg>
+              </span>
+              <span class="type-name">Médico</span>
+              <span class="type-desc">Cuello V · bolsillos</span>
+            </button>
+            <button type="button" class="type-btn" data-type="corporativo">
+              <span class="type-art art-midnight" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M24 10l-11 6-7 26 8 3 5-13v23h26V32l5 13 8-3-7-26-11-6-8 9-8-9z" fill="#fff" stroke="#02093a" stroke-width="1.8" stroke-linejoin="round"/><path d="M24 10l8 13 8-13M32 23v22" fill="none" stroke="#02093a" stroke-width="1.8" stroke-linejoin="round"/><circle cx="32" cy="30" r="1.6" fill="#02093a"/><circle cx="32" cy="38" r="1.6" fill="#02093a"/></svg>
+              </span>
+              <span class="type-name">Corporativo</span>
+              <span class="type-desc">Cuello · manga larga</span>
+            </button>
+            <button type="button" class="type-btn active" data-type="regular">
+              <span class="type-art art-marigold" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><path d="M22 10l-10 6-6 12 8 4 4-7v27c0 2 1 3 3 3h22c2 0 3-1 3-3V25l4 7 8-4-6-12-10-6c-1 6-4 9-10 9s-9-3-10-9z" fill="#fff" stroke="#02093a" stroke-width="1.8" stroke-linejoin="round"/><path d="M22 10c1 6 4 9 10 9s9-3 10-9" fill="none" stroke="#02093a" stroke-width="1.8"/></svg>
+              </span>
+              <span class="type-name">Regular</span>
+              <span class="type-desc">Cuello redondo</span>
+            </button>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="subhead">
+            <h3>Color de fondo</h3>
+            <span class="color-current" id="currentColorName">Beige</span>
+          </div>
+          <div class="swatches" id="swatches" role="group" aria-label="Colores disponibles"></div>
+          <label class="custom-color">
+            <input type="color" id="customColor" value="#e6d9c0" aria-label="Color personalizado">
+            <span>Color personalizado</span>
+            <code id="colorCode">#E6D9C0</code>
+          </label>
+        </section>
+
+        <section class="card" id="logo" aria-labelledby="cardLogo">
+          <div class="card-head">
+            <span class="step-num">2</span>
+            <div>
+              <h2 class="card-title" id="cardLogo">Añade tus logos <span class="scope-pill" id="logoScope">Frente</span></h2>
+              <p class="card-sub" id="logoCardSub">Logo para el frente. La espalda tiene su propio espacio.</p>
+            </div>
+          </div>
+
+          <div class="dropzone" id="dropzone" tabindex="0" role="group" aria-label="Subir logo para el frente">
+            <input type="file" id="logoInput" accept=".png,.jpg,.jpeg,.webp,.svg,image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+            <div class="drop-empty" id="dropEmpty">
+              <span class="drop-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15"/></svg>
+              </span>
+              <strong id="dropTitle">Adjuntar logo para el frente</strong>
+              <span>Haz clic o arrastra tu archivo aquí<br>PNG, JPG, SVG o WEBP · máx. 5 MB</span>
+            </div>
+            <div class="drop-file" id="dropFile" hidden>
+              <img id="logoThumb" alt="Logo cargado">
+              <div class="file-info">
+                <strong id="logoName">logo.png</strong>
+                <span id="logoStatus">Logo cargado en el frente</span>
+              </div>
+              <button type="button" class="btn-chip" id="logoChange">Cambiar</button>
+              <button type="button" class="btn-chip danger" id="logoRemove">Quitar</button>
+            </div>
+          </div>
+          <p class="error" id="logoError" role="alert" hidden></p>
+
+          <div class="logo-options" id="logoOptions">
+            <div class="segmented full" id="posToggle" role="group" aria-label="Posición del logo">
+              <button type="button" class="active" id="posChest" data-pos="chest">Pecho izquierdo</button>
+              <button type="button" data-pos="center">Centro</button>
+            </div>
+            <label class="slider">
+              <span class="slider-label">Tamaño <output id="sizeOut" for="sizeRange">80</output></span>
+              <input type="range" id="sizeRange" min="30" max="180" value="80" aria-label="Tamaño del logo">
+              <span class="slider-scale"><span>Pequeño</span><span>Grande</span></span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Resumen -->
+        <section class="summary-card" aria-labelledby="summaryTitle">
+          <div class="summary-head">
+            <div>
+              <p class="summary-kicker">Resumen</p>
+              <h2 id="summaryTitle">Tu diseño</h2>
+            </div>
+            <span class="pill pill-marigold">En vivo</span>
+          </div>
+          <dl>
+            <div><dt>Prenda</dt><dd id="sumType">Regular</dd></div>
+            <div><dt>Color</dt><dd id="sumColor"><i class="chip"></i><span>Beige</span></dd></div>
+            <div><dt>Logo frente</dt><dd id="sumLogoFront">Sin logo</dd></div>
+            <div><dt>Logo espalda</dt><dd id="sumLogoBack">Sin logo</dd></div>
+          </dl>
+          <svg class="summary-spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="none" stroke="#ffb110" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        </section>
+
+        <!-- Descarga -->
+        <section class="card download-card" id="descarga" aria-labelledby="cardDownload">
+          <div class="card-head">
+            <span class="step-num">3</span>
+            <div>
+              <h2 class="card-title" id="cardDownload">Descarga tu diseño</h2>
+              <p class="card-sub">Guárdalo listo para enviar o imprimir.</p>
+            </div>
+          </div>
+          <div class="download-actions">
+            <button type="button" class="btn-primary big" id="downloadBoth">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+              Descargar diseño completo
+            </button>
+            <button type="button" class="btn-tint" id="downloadCurrent">Solo esta vista</button>
+          </div>
+          <p class="note">El diseño completo incluye frente y espalda en una sola imagen PNG.</p>
+        </section>
+      </div>
+    </section>
+    <!-- Cómo funciona -->
+    <section class="steps" id="steps" aria-labelledby="stepsTitle">
+      <div class="steps-head">
+        <div>
+          <p class="kicker">Hecho a tu medida</p>
+          <h2 id="stepsTitle">De la idea a tu prenda<br>en tres pasos.</h2>
+        </div>
+        <p class="serif-lead">Sin registro, sin esperas y sin perder la naturalidad de una prenda real.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card step-marigold">
+          <span class="step-index">01</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M16 8l-8 5-5 9 7 4 4-6v20c0 2 1 3 3 3h14c2 0 3-1 3-3V20l4 6 7-4-5-9-8-5c-1 5-3 8-8 8s-7-3-8-8z" fill="none" stroke="#000" stroke-width="2.6" stroke-linejoin="round"/></svg>
+          <h3>Elige el corte</h3>
+          <p>Médico, corporativo o regular. Cada prenda se dibuja con su caída, costuras y detalles propios.</p>
+        </article>
+        <article class="step-card step-coral">
+          <span class="step-index">02</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="7" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="18" cy="18" r="3.2" fill="#fff"/><path d="M8 34l10-10 8 8 6-5 8 8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          <h3>Pinta y sube tu logo</h3>
+          <p>Prueba colores, elige la posición y añade un logo para el frente y otro distinto para la espalda. Arrástralos sobre la tela para ajustarlos a tu gusto.</p>
+        </article>
+        <article class="step-card step-sky">
+          <span class="step-index">03</span>
+          <svg class="step-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v22m0 0l-8-8m8 8l8-8M9 37h30" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Descarga en PNG</h3>
+          <p>Obtén una lámina cuidada con el frente y la espalda, lista para compartir o imprimir.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="brand brand-small">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="28" height="28">
+            <circle cx="24" cy="24" r="21.5" fill="#ffffff" stroke="#f64932" stroke-width="2.5"/>
+            <circle cx="17.5" cy="23" r="1.9" fill="#000"/>
+            <circle cx="30.5" cy="23" r="1.9" fill="#000"/>
+            <path d="M17 30c2.3 2.8 4.7 4 7 4s4.7-1.2 7-4" fill="none" stroke="#000" stroke-width="2.1" stroke-linecap="round"/>
+            <circle cx="36.5" cy="28" r="2.2" fill="#f6d5b8"/>
+          </svg>
+        </span>
+        <span class="brand-name">Camisa<span>Studio</span></span>
+      </div>
+      <p>Hecho con cariño para tus prendas · <span id="year">2026</span></p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
